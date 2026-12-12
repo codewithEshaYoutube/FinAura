@@ -7,7 +7,7 @@
 ---
 
 
-
+ 
 ![FinAura Dashboard Preview](dashboard1.png)
 
 ---
